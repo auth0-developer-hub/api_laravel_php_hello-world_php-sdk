@@ -8,23 +8,23 @@
     "packages": [
         {
             "name": "auth0/auth0-php",
-            "version": "8.11.1",
+            "version": "8.19.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/auth0/auth0-PHP.git",
-                "reference": "5d132ad4b3b95c5d5d342d09088d469568bfa627"
+                "reference": "043ddd31e75ce383c6060c30c683cfa3b5dd8c3b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/auth0/auth0-PHP/zipball/5d132ad4b3b95c5d5d342d09088d469568bfa627",
-                "reference": "5d132ad4b3b95c5d5d342d09088d469568bfa627",
+                "url": "https://api.github.com/repos/auth0/auth0-PHP/zipball/043ddd31e75ce383c6060c30c683cfa3b5dd8c3b",
+                "reference": "043ddd31e75ce383c6060c30c683cfa3b5dd8c3b",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "ext-mbstring": "*",
                 "ext-openssl": "*",
-                "php": "^8.1",
+                "php": "^8.2",
                 "php-http/multipart-stream-builder": "^1",
                 "psr-discovery/all": "^1",
                 "psr/http-client-implementation": "^1",
@@ -32,19 +32,19 @@
                 "psr/http-message-implementation": "^1"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2",
-                "friendsofphp/php-cs-fixer": "^3",
-                "mockery/mockery": "^1",
-                "pestphp/pest": "^2",
-                "phpstan/phpstan": "^1",
-                "phpstan/phpstan-strict-rules": "^1",
-                "psr-mock/http": "^1",
-                "rector/rector": "0.17.6",
-                "spatie/ray": "^1",
+                "ergebnis/composer-normalize": "~2.43.0",
+                "friendsofphp/php-cs-fixer": "~3.59.0",
+                "mockery/mockery": "~1.6.0",
+                "pestphp/pest": "~2.36.0",
+                "phpstan/phpstan": "~1.11.0",
+                "phpstan/phpstan-strict-rules": "~1.6.0",
+                "psr-mock/http": "~1.0.0",
+                "rector/rector": "~0.17.0",
+                "spatie/ray": "~1.41.0",
                 "symfony/cache": "^4 || ^5 || ^6",
                 "symfony/event-dispatcher": "^4 || ^5 || ^6",
-                "vimeo/psalm": "^5",
-                "wikimedia/composer-merge-plugin": "^2"
+                "vimeo/psalm": "~5.25.0",
+                "wikimedia/composer-merge-plugin": "~2.1.0"
             },
             "suggest": {
                 "psr/cache-implementation": "(PSR-6 Cache) Improve performance by avoiding making redundant network requests.",
@@ -53,16 +53,16 @@
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -101,9 +101,9 @@
             ],
             "support": {
                 "issues": "https://github.com/auth0/auth0-PHP/issues",
-                "source": "https://github.com/auth0/auth0-PHP/tree/8.11.1"
+                "source": "https://github.com/auth0/auth0-PHP/tree/8.19.0"
             },
-            "time": "2024-01-11T15:28:10+00:00"
+            "time": "2026-04-01T10:26:14+00:00"
         },
         {
             "name": "brick/math",
@@ -231,24 +231,24 @@
         },
         {
             "name": "composer/semver",
-            "version": "3.4.0",
+            "version": "3.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/semver.git",
-                "reference": "35e8d0af4486141bc745f23a29cc2091eb624a32"
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/semver/zipball/35e8d0af4486141bc745f23a29cc2091eb624a32",
-                "reference": "35e8d0af4486141bc745f23a29cc2091eb624a32",
+                "url": "https://api.github.com/repos/composer/semver/zipball/b3f93f75858c53e9f064d1eacc6a8a00949ea643",
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643",
                 "shasum": ""
             },
             "require": {
                 "php": "^5.3.2 || ^7.0 || ^8.0"
             },
             "require-dev": {
-                "phpstan/phpstan": "^1.4",
-                "symfony/phpunit-bridge": "^4.2 || ^5"
+                "phpstan/phpstan": "^1.11",
+                "symfony/phpunit-bridge": "^3 || ^7"
             },
             "type": "library",
             "extra": {
@@ -282,7 +282,7 @@
                     "homepage": "http://robbast.nl"
                 }
             ],
-            "description": "Semver library that offers utilities, version constraint parsing and validation.",
+            "description": "Version comparison library that offers utilities, version constraint parsing and validation.",
             "keywords": [
                 "semantic",
                 "semver",
@@ -292,7 +292,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/semver/issues",
-                "source": "https://github.com/composer/semver/tree/3.4.0"
+                "source": "https://github.com/composer/semver/tree/3.6.2"
             },
             "funding": [
                 {
@@ -302,13 +302,9 @@
                 {
                     "url": "https://github.com/composer",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/composer/composer",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2023-08-31T09:50:34+00:00"
+            "time": "2026-12-15T21:34:37+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
@@ -2575,16 +2571,16 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.19.2",
+            "version": "1.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "61e1a1eb69c92741f5896d9e05fb8e9d7e8bb0cb"
+                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/61e1a1eb69c92741f5896d9e05fb8e9d7e8bb0cb",
-                "reference": "61e1a1eb69c92741f5896d9e05fb8e9d7e8bb0cb",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
                 "shasum": ""
             },
             "require": {
@@ -2604,11 +2600,11 @@
             },
             "require-dev": {
                 "composer/composer": "^1.0.2|^2.0",
-                "graham-campbell/phpspec-skip-example-extension": "^5.0",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3",
-                "symfony/phpunit-bridge": "^6.2"
+                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
+                "sebastian/comparator": "^3.0.5 || ^4.0.8",
+                "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -2647,22 +2643,22 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.19.2"
+                "source": "https://github.com/php-http/discovery/tree/1.21.0"
             },
-            "time": "2023-11-30T16:49:05+00:00"
+            "time": "2026-11-29T13:21:59+00:00"
         },
         {
             "name": "php-http/multipart-stream-builder",
-            "version": "1.3.0",
+            "version": "1.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/multipart-stream-builder.git",
-                "reference": "f5938fd135d9fa442cc297dc98481805acfe2b6a"
+                "reference": "10086e6de6f53489cca5ecc45b6f468604d3460e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/multipart-stream-builder/zipball/f5938fd135d9fa442cc297dc98481805acfe2b6a",
-                "reference": "f5938fd135d9fa442cc297dc98481805acfe2b6a",
+                "url": "https://api.github.com/repos/php-http/multipart-stream-builder/zipball/10086e6de6f53489cca5ecc45b6f468604d3460e",
+                "reference": "10086e6de6f53489cca5ecc45b6f468604d3460e",
                 "shasum": ""
             },
             "require": {
@@ -2703,9 +2699,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/multipart-stream-builder/issues",
-                "source": "https://github.com/php-http/multipart-stream-builder/tree/1.3.0"
+                "source": "https://github.com/php-http/multipart-stream-builder/tree/1.4.2"
             },
-            "time": "2023-04-28T14:10:22+00:00"
+            "time": "2024-09-04T13:22:54+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -2784,40 +2780,42 @@
         },
         {
             "name": "psr-discovery/all",
-            "version": "1.0.0",
+            "version": "1.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/all.git",
-                "reference": "73deceb26d3190f53a5cd3b95751c6a223804a8b"
+                "reference": "a45d037ee15ee9f0dc7fc726f7f9b6f7fcff662c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/all/zipball/73deceb26d3190f53a5cd3b95751c6a223804a8b",
-                "reference": "73deceb26d3190f53a5cd3b95751c6a223804a8b",
+                "url": "https://api.github.com/repos/psr-discovery/all/zipball/a45d037ee15ee9f0dc7fc726f7f9b6f7fcff662c",
+                "reference": "a45d037ee15ee9f0dc7fc726f7f9b6f7fcff662c",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/cache-implementations": "^1.0",
-                "psr-discovery/container-implementations": "^1.0",
-                "psr-discovery/event-dispatcher-implementations": "^1.0",
-                "psr-discovery/http-client-implementations": "^1.0",
-                "psr-discovery/http-factory-implementations": "^1.0",
-                "psr-discovery/log-implementations": "^1.0"
+                "php": "^8.2",
+                "psr-discovery/cache-implementations": "^1",
+                "psr-discovery/clock-implementations": "^1",
+                "psr-discovery/container-implementations": "^1",
+                "psr-discovery/event-dispatcher-implementations": "^1",
+                "psr-discovery/http-client-implementations": "^1",
+                "psr-discovery/http-factory-implementations": "^1",
+                "psr-discovery/log-implementations": "^1",
+                "psr-discovery/simple-cache-implementations": "^1"
             },
             "type": "metapackage",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -2836,66 +2834,72 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
+            "description": "Lightweight library that discovers available PSR implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
             "homepage": "https://github.com/psr-discovery",
             "keywords": [
                 "PSR-11",
                 "discovery",
                 "psr",
                 "psr-14",
+                "psr-16",
                 "psr-17",
                 "psr-18",
+                "psr-20",
                 "psr-3",
                 "psr-6"
             ],
             "support": {
-                "source": "https://github.com/psr-discovery/all/tree/1.0.0"
+                "source": "https://github.com/psr-discovery/all/tree/1.4.0"
             },
-            "time": "2023-03-27T16:37:46+00:00"
+            "time": "2026-12-13T21:11:47+00:00"
         },
         {
             "name": "psr-discovery/cache-implementations",
-            "version": "1.0.0",
+            "version": "1.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/cache-implementations.git",
-                "reference": "33b63d8e324f4aff296508b592bbd4d71b45da68"
+                "reference": "bcf91654b65fc3f89d67848230c9be3ad0cb5352"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/cache-implementations/zipball/33b63d8e324f4aff296508b592bbd4d71b45da68",
-                "reference": "33b63d8e324f4aff296508b592bbd4d71b45da68",
+                "url": "https://api.github.com/repos/psr-discovery/cache-implementations/zipball/bcf91654b65fc3f89d67848230c9be3ad0cb5352",
+                "reference": "bcf91654b65fc3f89d67848230c9be3ad0cb5352",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/discovery": "^1.0",
-                "psr/cache": "^1.0 | ^2.0 | ^3.0"
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.3",
+                "psr/cache": "^1.0 || ^2.0 || ^3.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "beste/in-memory-cache": "^1.1",
+                "cache/apcu-adapter": "^1.0 || ^2.0 || ^3.0",
+                "cache/array-adapter": "^1.0 || ^2.0 || ^3.0",
+                "cache/void-adapter": "^1.0 || ^2.0 || ^3.0",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "mockery/mockery": "^1.6.12",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "tedivm/stash": "^0.16 || ^0.17 || ^0.18 || ^1.0",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -2914,7 +2918,7 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR-6 Cache implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
+            "description": "Lightweight library that discovers available PSR-6 Cache implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
             "homepage": "https://github.com/psr-discovery",
             "keywords": [
                 "cache",
@@ -2925,53 +2929,65 @@
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/cache-implementations/issues",
-                "source": "https://github.com/psr-discovery/cache-implementations/tree/1.0.0"
+                "source": "https://github.com/psr-discovery/cache-implementations/tree/1.7.0"
             },
-            "time": "2023-03-27T06:19:44+00:00"
+            "time": "2026-12-14T01:50:40+00:00"
         },
         {
-            "name": "psr-discovery/container-implementations",
-            "version": "1.0.0",
+            "name": "psr-discovery/clock-implementations",
+            "version": "1.2.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/psr-discovery/container-implementations.git",
-                "reference": "366612e9260f247d8b8ee279094a33dd4cbc6886"
+                "url": "https://github.com/psr-discovery/clock-implementations.git",
+                "reference": "c9ed9c09e0d500b5d59732e675729167cae28122"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/container-implementations/zipball/366612e9260f247d8b8ee279094a33dd4cbc6886",
-                "reference": "366612e9260f247d8b8ee279094a33dd4cbc6886",
+                "url": "https://api.github.com/repos/psr-discovery/clock-implementations/zipball/c9ed9c09e0d500b5d59732e675729167cae28122",
+                "reference": "c9ed9c09e0d500b5d59732e675729167cae28122",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/discovery": "^1.0",
-                "psr/container": "^1.0 | ^2.0"
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.6",
+                "psr/clock": "^1.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "arokettu/system-clock": "^2.0",
+                "bag2/clock": "^1.0",
+                "beste/clock": "^2.3 || ^3.0 || ^4.0",
+                "cakephp/chronos": "^3.1",
+                "ergebnis/clock": "^2.9",
+                "eventsauce/clock": "^1.2",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "lcobucci/clock": "^2.3 || ^3.0",
+                "lendable/clock": "^2.2 || ^3.0 || ^4.0",
+                "mockery/mockery": "^1.6.12",
+                "nesbot/carbon": "^2.69 || ^3.0",
+                "orisai/clock": "^1.1",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "sanmai/duoclock": "^0.1",
+                "symfony/clock": "^6.3 || ^7.0 || ^8.0",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1",
+                "wikimedia/timestamp": "^5.0"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -2990,8 +3006,94 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR-11 Container implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
-            "homepage": "https://github.com/psr-discovery/http-client-implementations",
+            "description": "Lightweight library that discovers available PSR-20 Clock implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
+            "homepage": "https://github.com/psr-discovery",
+            "keywords": [
+                "clock",
+                "clock-implementation",
+                "discovery",
+                "psr",
+                "psr-20"
+            ],
+            "support": {
+                "issues": "https://github.com/psr-discovery/clock-implementations/issues",
+                "source": "https://github.com/psr-discovery/clock-implementations/tree/1.2.0"
+            },
+            "time": "2026-12-13T23:22:01+00:00"
+        },
+        {
+            "name": "psr-discovery/container-implementations",
+            "version": "1.7.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/psr-discovery/container-implementations.git",
+                "reference": "675c8b58b86176e6981882ca408983f2f93166c3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/psr-discovery/container-implementations/zipball/675c8b58b86176e6981882ca408983f2f93166c3",
+                "reference": "675c8b58b86176e6981882ca408983f2f93166c3",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.3",
+                "psr/container": "^1.0 || ^2.0"
+            },
+            "require-dev": {
+                "aura/di": "^4.0 || ^5.0",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "illuminate/container": "^12.0 || ^13.0",
+                "internal/container": "^1.0",
+                "joomla/di": "^3.0 || ^4.0",
+                "laminas/laminas-servicemanager": "^3.3 || ^4.0",
+                "league/container": "^3.0 || ^4.0 || ^5.0",
+                "mockery/mockery": "^1.6.12",
+                "pestphp/pest": "^3.8",
+                "php-di/php-di": "^6.0 || ^7.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "spiral/core": "^3.0",
+                "symfony/dependency-injection": "^3.3 || ^4.0 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
+                "topthink/think-container": "^2.0 || ^3.0",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1",
+                "yiisoft/di": "^1.0"
+            },
+            "type": "library",
+            "extra": {
+                "merge-plugin": {
+                    "include": [
+                        "composer.local.json"
+                    ],
+                    "recurse": true,
+                    "replace": true,
+                    "merge-dev": true,
+                    "merge-extra": false,
+                    "merge-scripts": false,
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PsrDiscovery\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Evan Sims",
+                    "email": "hello@evansims.com",
+                    "homepage": "https://evansims.com/"
+                }
+            ],
+            "description": "Lightweight library that discovers available PSR-11 Container implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
+            "homepage": "https://github.com/psr-discovery/container-implementations",
             "keywords": [
                 "PSR-11",
                 "discovery",
@@ -2999,52 +3101,51 @@
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/container-implementations/issues",
-                "source": "https://github.com/psr-discovery/container-implementations/tree/1.0.0"
+                "source": "https://github.com/psr-discovery/container-implementations/tree/1.7.0"
             },
-            "time": "2023-03-27T06:18:27+00:00"
+            "time": "2026-12-14T01:50:45+00:00"
         },
         {
             "name": "psr-discovery/discovery",
-            "version": "1.0.2",
+            "version": "1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/discovery.git",
-                "reference": "83e746a138705d56f8e3dc102e28c79f32ae9b54"
+                "reference": "3be6038b41992940d7b3228219f6b30fd194322c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/discovery/zipball/83e746a138705d56f8e3dc102e28c79f32ae9b54",
-                "reference": "83e746a138705d56f8e3dc102e28c79f32ae9b54",
+                "url": "https://api.github.com/repos/psr-discovery/discovery/zipball/3be6038b41992940d7b3228219f6b30fd194322c",
+                "reference": "3be6038b41992940d7b3228219f6b30fd194322c",
                 "shasum": ""
             },
             "require": {
                 "composer/semver": "^3.0",
-                "php": "^8.0"
+                "php": "^8.2"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "mockery/mockery": "^1.6.12",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -3063,67 +3164,70 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR implementations by searching for a list of well-known classes that implement the relevant interfaces, and returning an instance of the first one that is found.",
+            "description": "Lightweight library that discovers available PSR implementations by searching for a list of well-known packages that implement the relevant interfaces, and returning an instance of the first one that is found.",
             "homepage": "https://github.com/psr-discovery/discovery",
             "keywords": [
                 "PSR-11",
                 "discovery",
                 "psr",
                 "psr-14",
+                "psr-16",
                 "psr-17",
                 "psr-18",
+                "psr-20",
                 "psr-3",
                 "psr-6"
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/discovery/issues",
-                "source": "https://github.com/psr-discovery/discovery/tree/1.0.2"
+                "source": "https://github.com/psr-discovery/discovery/tree/1.6.0"
             },
-            "time": "2023-03-27T19:49:39+00:00"
+            "time": "2026-12-13T21:04:52+00:00"
         },
         {
             "name": "psr-discovery/event-dispatcher-implementations",
-            "version": "1.0.0",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/event-dispatcher-implementations.git",
-                "reference": "903d05afe29bd1a17c18924004d282d28bda1759"
+                "reference": "b664b7e3feafd9a1f6282ba5a2b2bc12b115ddb4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/event-dispatcher-implementations/zipball/903d05afe29bd1a17c18924004d282d28bda1759",
-                "reference": "903d05afe29bd1a17c18924004d282d28bda1759",
+                "url": "https://api.github.com/repos/psr-discovery/event-dispatcher-implementations/zipball/b664b7e3feafd9a1f6282ba5a2b2bc12b115ddb4",
+                "reference": "b664b7e3feafd9a1f6282ba5a2b2bc12b115ddb4",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/discovery": "^1.0",
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.3",
                 "psr/event-dispatcher": "^1.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "league/event": "^3.0",
+                "mockery/mockery": "^1.6.12",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "symfony/event-dispatcher": "^4.3 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -3142,62 +3246,75 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR-14 Event Dispatcher implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
-            "homepage": "https://github.com/psr-discovery/http-client-implementations",
+            "description": "Lightweight library that discovers available PSR-14 Event Dispatcher implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
+            "homepage": "https://github.com/psr-discovery/event-dispatcher-implementations",
             "keywords": [
                 "discovery",
                 "psr",
-                "psr-18"
+                "psr-14"
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/event-dispatcher-implementations/issues",
-                "source": "https://github.com/psr-discovery/event-dispatcher-implementations/tree/1.0.0"
+                "source": "https://github.com/psr-discovery/event-dispatcher-implementations/tree/1.5.0"
             },
-            "time": "2023-03-27T06:17:31+00:00"
+            "time": "2026-12-14T01:50:49+00:00"
         },
         {
             "name": "psr-discovery/http-client-implementations",
-            "version": "1.0.0",
+            "version": "1.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/http-client-implementations.git",
-                "reference": "ca0cbc370789a3fd0f6aa3e7c4f4e5c123eadef3"
+                "reference": "9dc88b032af7c286444676609a451f8898a0d711"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/http-client-implementations/zipball/ca0cbc370789a3fd0f6aa3e7c4f4e5c123eadef3",
-                "reference": "ca0cbc370789a3fd0f6aa3e7c4f4e5c123eadef3",
+                "url": "https://api.github.com/repos/psr-discovery/http-client-implementations/zipball/9dc88b032af7c286444676609a451f8898a0d711",
+                "reference": "9dc88b032af7c286444676609a451f8898a0d711",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/discovery": "^1.0",
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.3",
+                "psr-discovery/http-factory-implementations": "^1.1",
                 "psr/http-client": "^1.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "art4/requests-psr18-adapter": "^1.0.1",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "guzzlehttp/guzzle": "^7.0 || ^8.0",
+                "joomla/http": "^3.0 || ^4.0",
+                "kriswallsmith/buzz": "^1.0",
+                "mockery/mockery": "^1.6.12",
+                "nimbly/shuttle": "^1.0 || ^2.0",
+                "nyholm/psr7": "^1.0",
+                "pestphp/pest": "^3.8",
+                "php-http/curl-client": "^2.1",
+                "php-http/guzzle7-adapter": "^0.1 || ^1.0",
+                "php-http/mock-client": "^1.5",
+                "php-http/socket-client": "^2.1",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "psr-mock/http-client-implementation": "^1.0",
+                "rector/rector": "^2.9",
+                "symfony/http-client": "^4.3 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
+                "vimeo/psalm": "^7.32",
+                "voku/httpful": "^2.2 || ^3.0",
+                "wikimedia/composer-merge-plugin": "^2.1"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -3216,7 +3333,7 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR-18 HTTP Client implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
+            "description": "Lightweight library that discovers available PSR-18 HTTP Client implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
             "homepage": "https://github.com/psr-discovery/http-client-implementations",
             "keywords": [
                 "discovery",
@@ -3225,53 +3342,66 @@
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/http-client-implementations/issues",
-                "source": "https://github.com/psr-discovery/http-client-implementations/tree/1.0.0"
+                "source": "https://github.com/psr-discovery/http-client-implementations/tree/1.10.0"
             },
-            "time": "2023-03-27T06:16:24+00:00"
+            "time": "2026-12-14T01:50:54+00:00"
         },
         {
             "name": "psr-discovery/http-factory-implementations",
-            "version": "1.0.1",
+            "version": "1.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/http-factory-implementations.git",
-                "reference": "064bb0ec6d2e49aeb6f15aa5a8793abe02daf56b"
+                "reference": "89d023b1a27c76a7a893c0b0258346afc1ab6f0f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/http-factory-implementations/zipball/064bb0ec6d2e49aeb6f15aa5a8793abe02daf56b",
-                "reference": "064bb0ec6d2e49aeb6f15aa5a8793abe02daf56b",
+                "url": "https://api.github.com/repos/psr-discovery/http-factory-implementations/zipball/89d023b1a27c76a7a893c0b0258346afc1ab6f0f",
+                "reference": "89d023b1a27c76a7a893c0b0258346afc1ab6f0f",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/discovery": "^1.0",
-                "psr/http-factory": "^1.0"
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.4",
+                "psr/http-factory": "^1.0",
+                "psr/http-message": "^1.1 || ^2.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "art4/requests-psr18-adapter": "^1.0.1",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "guzzlehttp/psr7": "^2.0 || ^3.0",
+                "http-interop/http-factory-guzzle": "^1.0",
+                "httpsoft/http-message": "^1.0.4",
+                "laminas/laminas-diactoros": "^2.0 || ^3.0",
+                "league/uri": "^6.4 || ^7.0",
+                "mockery/mockery": "^1.6.12",
+                "neos/http-factories": "^7.0 || ^8.0 || ^9.0",
+                "nimbly/capsule": "^2.0 || ^3.0",
+                "nyholm/psr7": "^1.0",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "phrity/net-uri": "^1.0 || ^2.0",
+                "psr-mock/http-factory-implementation": "^1.0",
+                "rector/rector": "^2.9",
+                "slim/psr7": "^1.0",
+                "tuupola/http-factory": "^1.0.2",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -3290,62 +3420,65 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR-17 HTTP Factory implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
+            "description": "Lightweight library that discovers available PSR-17 HTTP Factory implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
             "homepage": "https://github.com/psr-discovery/http-factory-implementations",
             "keywords": [
                 "discovery",
                 "psr",
-                "psr-18"
+                "psr-17"
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/http-factory-implementations/issues",
-                "source": "https://github.com/psr-discovery/http-factory-implementations/tree/1.0.1"
+                "source": "https://github.com/psr-discovery/http-factory-implementations/tree/1.7.0"
             },
-            "time": "2023-04-26T06:22:45+00:00"
+            "time": "2026-12-14T01:50:58+00:00"
         },
         {
             "name": "psr-discovery/log-implementations",
-            "version": "1.0.0",
+            "version": "1.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psr-discovery/log-implementations.git",
-                "reference": "7be7af9bb1bf41a4985356b16cc654e0227eed38"
+                "reference": "bac0e6a500e1d8367082e2a192cabf41ab365a00"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psr-discovery/log-implementations/zipball/7be7af9bb1bf41a4985356b16cc654e0227eed38",
-                "reference": "7be7af9bb1bf41a4985356b16cc654e0227eed38",
+                "url": "https://api.github.com/repos/psr-discovery/log-implementations/zipball/bac0e6a500e1d8367082e2a192cabf41ab365a00",
+                "reference": "bac0e6a500e1d8367082e2a192cabf41ab365a00",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0",
-                "psr-discovery/discovery": "^1.0",
-                "psr/log": "^1.0 | ^2.0 | ^3.0"
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.3",
+                "psr/log": "^1.0 || ^2.0 || ^3.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.14",
-                "infection/infection": "^0.26",
-                "mockery/mockery": "^1.5",
-                "pestphp/pest": "^2.0",
-                "phpstan/phpstan": "^1.10",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "rector/rector": "^0.15",
-                "vimeo/psalm": "^5.8",
-                "wikimedia/composer-merge-plugin": "^2.0"
+                "apix/log": "^1.0",
+                "colinodell/psr-testlogger": "^1.0",
+                "fig/log-test": "^1.0",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "metasyntactical/inmemory-logger": "^2.0",
+                "mockery/mockery": "^1.6.12",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1"
             },
             "type": "library",
             "extra": {
                 "merge-plugin": {
-                    "ignore-duplicates": false,
                     "include": [
                         "composer.local.json"
                     ],
+                    "recurse": true,
+                    "replace": true,
                     "merge-dev": true,
                     "merge-extra": false,
-                    "merge-extra-deep": false,
                     "merge-scripts": false,
-                    "recurse": true,
-                    "replace": true
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
                 }
             },
             "autoload": {
@@ -3364,7 +3497,7 @@
                     "homepage": "https://evansims.com/"
                 }
             ],
-            "description": "Lightweight library that discovers available PSR-3 Log implementations by searching for a list of well-known classes that implement the relevant interface, and returns an instance of the first one that is found.",
+            "description": "Lightweight library that discovers available PSR-3 Log implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
             "homepage": "https://github.com/psr-discovery",
             "keywords": [
                 "discovery",
@@ -3375,9 +3508,87 @@
             ],
             "support": {
                 "issues": "https://github.com/psr-discovery/log-implementations/issues",
-                "source": "https://github.com/psr-discovery/log-implementations/tree/1.0.0"
+                "source": "https://github.com/psr-discovery/log-implementations/tree/1.7.0"
             },
-            "time": "2023-03-27T06:14:11+00:00"
+            "time": "2026-12-14T01:51:03+00:00"
+        },
+        {
+            "name": "psr-discovery/simple-cache-implementations",
+            "version": "1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/psr-discovery/simple-cache-implementations.git",
+                "reference": "738f41fe64138488b1e2cbb92c2675d5e46c546c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/psr-discovery/simple-cache-implementations/zipball/738f41fe64138488b1e2cbb92c2675d5e46c546c",
+                "reference": "738f41fe64138488b1e2cbb92c2675d5e46c546c",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2",
+                "psr-discovery/discovery": "^1.5",
+                "psr/simple-cache": "^1.0 || ^2.0 || ^3.0"
+            },
+            "require-dev": {
+                "cache/apcu-adapter": "^1.0 || ^2.0 || ^3.0",
+                "cache/array-adapter": "^1.0 || ^2.0 || ^3.0",
+                "cache/void-adapter": "^1.0 || ^2.0 || ^3.0",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "mockery/mockery": "^1.6.12",
+                "pestphp/pest": "^3.8",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-strict-rules": "^2.1",
+                "rector/rector": "^2.9",
+                "vimeo/psalm": "^7.32",
+                "wikimedia/composer-merge-plugin": "^2.1"
+            },
+            "type": "library",
+            "extra": {
+                "merge-plugin": {
+                    "include": [
+                        "composer.local.json"
+                    ],
+                    "recurse": true,
+                    "replace": true,
+                    "merge-dev": true,
+                    "merge-extra": false,
+                    "merge-scripts": false,
+                    "merge-extra-deep": false,
+                    "ignore-duplicates": false
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PsrDiscovery\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Evan Sims",
+                    "email": "hello@evansims.com",
+                    "homepage": "https://evansims.com/"
+                }
+            ],
+            "description": "Lightweight library that discovers available PSR-16 Simple Cache implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found.",
+            "homepage": "https://github.com/psr-discovery",
+            "keywords": [
+                "discovery",
+                "psr",
+                "psr-16",
+                "simple-cache",
+                "simple-cache-implementation"
+            ],
+            "support": {
+                "issues": "https://github.com/psr-discovery/simple-cache-implementations/issues",
+                "source": "https://github.com/psr-discovery/simple-cache-implementations/tree/1.1.0"
+            },
+            "time": "2026-12-14T01:51:08+00:00"
         },
         {
             "name": "psr/cache",
@@ -3633,20 +3844,20 @@
         },
         {
             "name": "psr/http-factory",
-            "version": "1.0.2",
+            "version": "1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/http-factory.git",
-                "reference": "e616d01114759c4c489f93b099585439f795fe35"
+                "reference": "2b4765fddfe3b508ac62f829e852b1501d3f6e8a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/http-factory/zipball/e616d01114759c4c489f93b099585439f795fe35",
-                "reference": "e616d01114759c4c489f93b099585439f795fe35",
+                "url": "https://api.github.com/repos/php-fig/http-factory/zipball/2b4765fddfe3b508ac62f829e852b1501d3f6e8a",
+                "reference": "2b4765fddfe3b508ac62f829e852b1501d3f6e8a",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.0.0",
+                "php": ">=7.1",
                 "psr/http-message": "^1.0 || ^2.0"
             },
             "type": "library",
@@ -3670,7 +3881,7 @@
                     "homepage": "https://www.php-fig.org/"
                 }
             ],
-            "description": "Common interfaces for PSR-7 HTTP message factories",
+            "description": "PSR-17: Common interfaces for PSR-7 HTTP message factories",
             "keywords": [
                 "factory",
                 "http",
@@ -3682,9 +3893,9 @@
                 "response"
             ],
             "support": {
-                "source": "https://github.com/php-fig/http-factory/tree/1.0.2"
+                "source": "https://github.com/php-fig/http-factory"
             },
-            "time": "2023-04-10T20:10:41+00:00"
+            "time": "2024-04-15T12:06:14+00:00"
         },
         {
             "name": "psr/http-message",
@@ -3741,16 +3952,16 @@
         },
         {
             "name": "psr/log",
-            "version": "3.0.0",
+            "version": "3.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/log.git",
-                "reference": "fe5ea303b0887d5caefd3d431c3e61ad47037001"
+                "reference": "f16e1d5863e37f8d8c2a01719f5b34baa2b714d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/log/zipball/fe5ea303b0887d5caefd3d431c3e61ad47037001",
-                "reference": "fe5ea303b0887d5caefd3d431c3e61ad47037001",
+                "url": "https://api.github.com/repos/php-fig/log/zipball/f16e1d5863e37f8d8c2a01719f5b34baa2b714d3",
+                "reference": "f16e1d5863e37f8d8c2a01719f5b34baa2b714d3",
                 "shasum": ""
             },
             "require": {
@@ -3785,9 +3996,9 @@
                 "psr-3"
             ],
             "support": {
-                "source": "https://github.com/php-fig/log/tree/3.0.0"
+                "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2021-07-14T16:46:02+00:00"
+            "time": "2024-09-11T13:17:53+00:00"
         },
         {
             "name": "psr/simple-cache",
@@ -9105,12 +9316,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.1"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.6.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
